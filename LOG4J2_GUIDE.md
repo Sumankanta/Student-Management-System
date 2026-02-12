@@ -1,0 +1,1 @@
+See the project README and log4j2.xml for configuration examples.\n

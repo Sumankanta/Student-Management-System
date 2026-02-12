@@ -1,0 +1,7 @@
+COMPILING NOTE:
+This archive contains full source code. To build the compiled JAR locally, run:
+
+    mvn clean package
+
+After successful build, the JAR will be available in target/ as:
+    student-management-system-1.0-SNAPSHOT.jar

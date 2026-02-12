@@ -1,0 +1,25 @@
+2026-02-12 06:57:56.001 [main] INFO  com.sms.dataop.DatabaseOperationImpl - DatabaseOperationImpl initialized with 8 students
+2026-02-12 06:57:56.019 [main] INFO  com.sms.service.StudentServiceImpl - StudentServiceImpl initialized with default DatabaseOperationImpl
+2026-02-12 06:57:56.024 [main] INFO  com.sms.main.App - 📘 Application started
+2026-02-12 06:58:22.482 [main] INFO  com.sms.service.StudentServiceImpl - Service: Retrieving all students
+2026-02-12 06:58:22.509 [main] INFO  com.sms.main.App - Displayed 8 students
+2026-02-12 06:58:42.236 [main] INFO  com.sms.service.StudentServiceImpl - Service: Getting students by major: computer science
+2026-02-12 06:58:42.243 [main] INFO  com.sms.main.App - Displayed 4 students for major: computer science
+2026-02-12 06:59:02.150 [main] INFO  com.sms.service.StudentServiceImpl - Service: Adding new student - Name: Suman, Grade: 15, Major: Computer science
+2026-02-12 06:59:02.194 [main] INFO  com.sms.dataop.DatabaseOperationImpl - Student added successfully with ID: 1009
+2026-02-12 06:59:02.196 [main] INFO  com.sms.main.App - Student added successfully: Student{studentId=1009, name='Suman', grade=15, major='Computer science', enrollmentYear=2026, isFullTime=true, courses=[], dateOfBirth=2000-01-01}
+2026-02-12 06:59:17.196 [main] INFO  com.sms.service.StudentServiceImpl - Service: Updating grade for student ID: 1009
+2026-02-12 06:59:17.201 [main] INFO  com.sms.dataop.DatabaseOperationImpl - Updated student ID 1009 grade to 95
+2026-02-12 06:59:17.202 [main] INFO  com.sms.main.App - Student updated successfully: Student{studentId=1009, name='Suman', grade=95, major='Computer science', enrollmentYear=2026, isFullTime=true, courses=[], dateOfBirth=2000-01-01}
+2026-02-12 06:59:25.593 [main] INFO  com.sms.service.StudentServiceImpl - Service: Finding student by ID: 1009
+2026-02-12 06:59:25.598 [main] INFO  com.sms.main.App - Student found: Student{studentId=1009, name='Suman', grade=95, major='Computer science', enrollmentYear=2026, isFullTime=true, courses=[], dateOfBirth=2000-01-01}
+2026-02-12 06:59:33.879 [main] INFO  com.sms.service.StudentServiceImpl - Service: Getting top 5 students
+2026-02-12 06:59:33.894 [main] INFO  com.sms.main.App - Displayed top 5 students.
+2026-02-12 06:59:42.463 [main] INFO  com.sms.service.StudentServiceImpl - Service: Calculating average grade
+2026-02-12 06:59:42.506 [main] INFO  com.sms.main.App - Average grade calculated: 86.11111111111111
+2026-02-12 06:59:55.118 [main] INFO  com.sms.service.StudentServiceImpl - Service: Deleting student with ID: 1009
+2026-02-12 06:59:55.119 [main] INFO  com.sms.dataop.DatabaseOperationImpl - Student with ID 1009 deleted successfully
+2026-02-12 06:59:55.121 [main] INFO  com.sms.main.App - Student deleted successfully: ID=1009
+2026-02-12 07:06:48.317 [main] INFO  com.sms.dataop.DatabaseOperationImpl - DatabaseOperationImpl initialized with 8 students
+2026-02-12 07:06:48.327 [main] INFO  com.sms.service.StudentServiceImpl - StudentServiceImpl initialized with default DatabaseOperationImpl
+2026-02-12 07:06:48.333 [main] INFO  com.sms.main.App - 📘 Application started
